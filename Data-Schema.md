@@ -28,6 +28,8 @@
 | id              | integer    | not null, PK |
 | should_id       | integer    | not null, FK |
 | content         | text       | not null     |
+| created_at      | timestamp  | not null     |
+| updated_at      | timestamp  | not null     |
 * should_id references Shoulds table
 
 
@@ -46,6 +48,6 @@ BONUS:
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| should_id       | string     | not null, FK |
+| should_id       | integer     | not null, FK |
 | hashtag         | string     | not null, FK |
 
