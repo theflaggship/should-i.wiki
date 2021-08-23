@@ -39,7 +39,23 @@
 | id              | integer    | not null, PK |
 | user_id         | integer    | not null, FK |
 | option_id       | integer    | not null, FK |
+| created_at      | timestamp  | not null     |
+| updated_at      | timestamp  | not null     |
 * user_id references Users table
+* option_id references Options table
+
+# Comments
+|   Column Name   | Data Type  |   Details    |
+|:---------------:|:----------:|:------------:|
+| id              | integer    | not null, PK |
+| user_id         | integer    | not null, FK |
+| should_id       | integer    | not null, FK |
+| text            | string     | not null     |
+| timestamp       | datetime   | not null     |
+| created_at      | timestamp  | not null     |
+| updated_at      | timestamp  | not null     |
+* user_id references Users table
+* should_id references Shoulds table
 
 <br/>
 
