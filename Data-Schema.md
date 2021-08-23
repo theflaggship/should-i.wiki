@@ -37,10 +37,11 @@
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
+| user_id         | integer    | not null, FK |
 | option_id       | integer    | not null, FK |
+* user_id references Users table
 
-
-
+<br/>
 
 BONUS:
 
@@ -48,6 +49,15 @@ BONUS:
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| should_id       | integer     | not null, FK |
+| should_id       | integer    | not null, FK |
 | hashtag         | string     | not null, FK |
+* should_id references Shoulds table
 
+# Followers
+|   Column Name   | Data Type  |   Details    |
+|:---------------:|:----------:|:------------:|
+| id              | integer    | not null, PK |
+| follower_id     | integer    | not null, FK |
+| following_id    | integer    | not null, FK |
+* follower_id references Users table
+* followeing_id references Users table
