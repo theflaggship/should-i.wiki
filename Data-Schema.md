@@ -18,6 +18,7 @@
 | user_id         | integer    | not null, FK |
 | question        | string     | not null     |
 | location        | string     | not null     |
+| total_vote_count| integer    | not null     |
 | created_at      | timestamp  | not null     |
 | updated_at      | timestamp  | not null     |
 * user_id references Users table
@@ -28,6 +29,7 @@
 | id              | integer    | not null, PK |
 | should_id       | integer    | not null, FK |
 | content         | text       | not null     |
+| vote_count      | integer    | not null     |
 | created_at      | timestamp  | not null     |
 | updated_at      | timestamp  | not null     |
 * should_id references Shoulds table
