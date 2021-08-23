@@ -45,13 +45,20 @@
 
 BONUS:
 
-# Hashtags
+# Tags
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
+| text            | string     | not null, FK |
+
+# Tagged-Shoulds
+|   Column Name   | Data Type  |   Details    |
+|:---------------:|:----------:|:------------:|
+| id              | integer    | not null, PK |
+| tag_id          | integer    | not null, FK |
 | should_id       | integer    | not null, FK |
-| hashtag         | string     | not null, FK |
 * should_id references Shoulds table
+* tag_id references Tags table
 
 # Followers
 |   Column Name   | Data Type  |   Details    |
