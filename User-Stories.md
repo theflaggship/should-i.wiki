@@ -1,7 +1,7 @@
 ## Should-I Polls
 
 
-### Share New Poll
+### Create New Poll
 
 * As a logged-in user, I want to be able to create and share a new Should-I poll, with options, so that other users can vote on those options.
   * When I'm logged in and on the home page:
@@ -54,7 +54,7 @@
     * I can select another option on a user's poll and it will change my vote from one option to another.
 
 
-### Deleting a Poll
+### Deleting a Vote
 
 * As a logged-in user, I want to be able to delete my vote from an option.
   * When I'm on the home or `/users/:id` page:
