@@ -1,11 +1,11 @@
 ## Should-I Polls
 
 
-### Create New Poll
+### Share New Poll
 
-* As a logged-in user, I want to be able to create a new Should-I poll, with options, so that other users can vote on those options.
+* As a logged-in user, I want to be able to create and share a new Should-I poll, with options, so that other users can vote on those options.
   * When I'm logged in and on the home page:
-    * I can select an easy-to-find "add new" button, add two to four options for the poll, and click a "post" button to save. 
+    * I can select an easy-to-find "add new" button, add a should question, add two to four options for the poll, either in text or image form, and click a "post" button to save. 
 
 
 ### Viewing My Polls
@@ -16,7 +16,7 @@
       * So that I can delete or edit my current and past polls.
 
 
-### Editings a Poll
+### Editing a Poll
 
 * As a logged-in user, I want to be able to edit a Should-I poll, its number of options, and/or each option's content.
   * When I'm on the `/users/:id` page:
