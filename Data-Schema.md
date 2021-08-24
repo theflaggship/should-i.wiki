@@ -11,7 +11,7 @@
 * email : Unique : true
 * username : Unique : true
 
-# Shoulds
+# Shoulds / Posts
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
