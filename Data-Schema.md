@@ -15,7 +15,7 @@
 * email : Unique : true
 * username : Unique : true
 
-# Shoulds / Posts
+# Polls
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
@@ -28,7 +28,7 @@
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
-| should_id       | integer    | not null, FK |
+| poll_id         | integer    | not null, FK |
 | content         | text       | not null     |
 | created_at      | timestamp  | not null     |
 * should_id references Shoulds table
@@ -49,7 +49,7 @@
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | user_id         | integer    | not null, FK |
-| should_id       | integer    | not null, FK |
+| poll_id         | integer    | not null, FK |
 | text            | string     | not null     |
 | created_at      | timestamp  | not null     |
 * user_id references Users table
@@ -71,7 +71,7 @@ BONUS:
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
 | tag_id          | integer    | not null, FK |
-| should_id       | integer    | not null, FK |
+| poll_id         | integer    | not null, FK |
 | created_at      | timestamp  | not null     |
 * should_id references Shoulds table
 * tag_id references Tags table
