@@ -47,7 +47,7 @@
       * So that I can delete or edit my past votes.
 
 
-### Editings a Vote
+### Editing a Vote
 
 * As a logged-in user, I want to be able to change my vote from one poll option to another.
   * When I'm on the home or `/users/:id` page:
