@@ -24,3 +24,5 @@ Minimal Viable Product Feature List
     * add, edit, view, and delete a comment on their or other users' polls.
 
 ## BONUS
+- Tags / Categories for polls
+- Followers / Friends functionality
