@@ -11,16 +11,16 @@ Minimal Viable Product Feature List
     * directed to a login/signup form.
   
 ## Should-I Polls CRUD
-  **Logged in Users** can:
+- **Logged in Users** can:
     * view their and other users' polls on the home page. 
     * add, edit and delete polls on Should-I
 
 ## Votes CRUD
-  **Logged in Users** can:
+- **Logged in Users** can:
     * add, change or delete a vote on another user's poll. 
 
 ## Comments CRUD
-  **Logged in Users** can:
+- **Logged in Users** can:
     * add, edit, view, and delete a comment on their or other users' polls.
 
 ## BONUS
