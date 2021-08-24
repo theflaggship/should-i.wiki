@@ -15,7 +15,7 @@
 * email : Unique : true
 * username : Unique : true
 
-# Polls
+# Polls / Shoulds
 |   Column Name   | Data Type  |   Details    |
 |:---------------:|:----------:|:------------:|
 | id              | integer    | not null, PK |
@@ -50,7 +50,7 @@
 | id              | integer    | not null, PK |
 | user_id         | integer    | not null, FK |
 | poll_id         | integer    | not null, FK |
-| text            | string     | not null     |
+| caption         | string     | not null     |
 | created_at      | timestamp  | not null     |
 * user_id references Users table
 * should_id references Shoulds table
